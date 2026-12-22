@@ -171,3 +171,6 @@ The preparation command never writes into `data/raw/`. It preserves raw and clea
 - Treat confidence as a calibrated estimate, not a guarantee of truth.
 
 See `docs/research/research_review.md`, `docs/architecture/system_design.md`, `docs/data/dataset_protocol.md`, and `docs/data/dataset_preparation_report.md` for the current evidence base, results, and open decisions.
+
+## Credits
+Frontend by Aarush Verma ([@AarushVerma07](https://github.com/AarushVerma07))
