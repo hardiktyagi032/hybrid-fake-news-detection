@@ -47,8 +47,6 @@ REQUIRED = [
     "notebooks/classical_ml_colab.ipynb",
     "evaluation/contemporary_2026.json",
     "frontend/package.json",
-    "frontend/src/data/trainingResults.js",
-    "frontend/src/pages/ModelAudit.jsx",
     "data/raw",
     "data/interim",
     "data/processed",
