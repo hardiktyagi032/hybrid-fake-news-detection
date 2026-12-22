@@ -1,0 +1,89 @@
+{
+  "status": "ok",
+  "totalResults": 7,
+  "_note": "SYNTHETIC fixture - fictional events, not real news",
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Riverton Daily Ledger"
+      },
+      "author": "Staff",
+      "title": "Riverton council approves $40 million tram line budget",
+      "description": "Riverton city council voted 7-2 on Tuesday to approve a 40 million dollar budget for the new tram line, with construction expected to begin next spring.",
+      "url": "https://ledger.example.org/2026/02/tram-budget",
+      "publishedAt": "2026-02-10T09:30:00Z",
+      "content": "Riverton city council voted 7-2 on Tuesday to approve a 40 million dollar budget for the new tram line, with construction expected to begin next spring. Mayor Alder said the line would connect the station and the harbour. [+1204 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Valley Wire"
+      },
+      "author": null,
+      "title": "Tram budget approved in Riverton",
+      "description": "Riverton city council voted 7-2 on Tuesday to approve a 40 million dollar budget for the new tram line, with construction expected to begin next spring.",
+      "url": "https://valleywire.example.net/politics/riverton-tram-budget?utm_source=feed",
+      "publishedAt": "2026-02-10T12:00:00Z",
+      "content": "Riverton city council voted 7-2 on Tuesday to approve a 40 million dollar budget for the new tram line, with construction expected to begin next spring. Mayor Alder said the line would connect the station and the harbour. [+1204 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Riverton Daily Ledger"
+      },
+      "author": null,
+      "title": "Old Mill Bridge reopens to traffic after repairs",
+      "description": "The Old Mill Bridge reopened to traffic on March 3 after six months of repair work, the Riverton transport office said.",
+      "url": "https://ledger.example.org/2026/03/old-mill-bridge-reopens",
+      "publishedAt": "2026-03-03T16:45:00Z",
+      "content": "The Old Mill Bridge reopened to traffic on March 3 after six months of repair work, the Riverton transport office said. [+800 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Harbor Courier"
+      },
+      "author": "J. Marlow",
+      "title": "Old Mill Bridge reopening delayed, officials say",
+      "description": "Contrary to earlier reports, the Old Mill Bridge has not reopened to traffic and will remain closed until inspections finish, a transport office spokesperson said.",
+      "url": "https://courier.example.com/news/old-mill-bridge-delayed",
+      "publishedAt": "2026-03-04T08:10:00Z",
+      "content": null
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Riverton Daily Ledger"
+      },
+      "author": null,
+      "title": "Riverton schools review budget priorities",
+      "description": "Riverton school board members began reviewing budget priorities for the next academic year on Thursday.",
+      "url": "https://ledger.example.org/2026/04/school-budget-review",
+      "publishedAt": "2026-04-02T10:00:00Z",
+      "content": null
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unknown"
+      },
+      "title": "Old Mill Bridge entry without a URL",
+      "description": "Bridge item lacking url.",
+      "url": null,
+      "publishedAt": null,
+      "content": null
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Removed"
+      },
+      "title": "[Removed]",
+      "description": "[Removed]",
+      "url": "https://removed.com",
+      "publishedAt": "1970-01-01T00:00:00Z",
+      "content": "[Removed]"
+    }
+  ]
+}

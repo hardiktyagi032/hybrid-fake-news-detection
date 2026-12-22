@@ -1,0 +1,21 @@
+{
+  "_note": "SYNTHETIC fixture - fictional events, not real news",
+  "articles": [
+    {
+      "url": "https://tramwatch.example.com/riverton-tram-budget-vote",
+      "title": "Riverton tram line budget vote passes",
+      "seendate": "20260210T101500Z",
+      "domain": "tramwatch.example.com",
+      "language": "English",
+      "sourcecountry": "Freedonia"
+    },
+    {
+      "url": "https://millnews.example.org/old-mill-bridge-ceremony",
+      "title": "Old Mill Bridge reopening ceremony held on March 3",
+      "seendate": "20260303T150000Z",
+      "domain": "millnews.example.org",
+      "language": "English",
+      "sourcecountry": "Freedonia"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+﻿# RAG + NLI module dependencies
+pydantic>=2.6,<3
+requests>=2.31,<3
+python-dotenv>=1.0,<2
+numpy>=1.26,<3
+rank-bm25==0.2.2
+faiss-cpu>=1.8,<2
+sentence-transformers>=3.0,<6
+transformers>=4.41,<6
+torch>=2.2,<3

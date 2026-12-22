@@ -1,0 +1,34 @@
+[
+  {
+    "source_type": "curated",
+    "title": "Tram line funding",
+    "text": "The council gave final approval to the Riverton tram project funding of 40 million dollars.",
+    "url": "https://archive.example.org/tram-funding",
+    "publisher": "Example Archive",
+    "published_at": "2026-02-11"
+  },
+  {
+    "source_type": "curated",
+    "title": "Bridge status",
+    "text": "Old Mill Bridge remains closed pending structural inspection.",
+    "url": "https://archive.example.org/bridge-status",
+    "publisher": "Example Archive",
+    "published_at": "2026-03-05"
+  },
+  {
+    "source_type": "curated",
+    "title": "Harbour weather",
+    "text": "Fog is expected over the harbour on Friday morning with light winds.",
+    "url": "https://archive.example.org/weather",
+    "publisher": "Example Archive",
+    "published_at": "2026-03-06"
+  },
+  {
+    "source_type": "curated",
+    "title": "School calendar",
+    "text": "The Riverton school board published the academic calendar for next year.",
+    "url": "https://archive.example.org/school-calendar",
+    "publisher": "Example Archive",
+    "published_at": "2026-04-01"
+  }
+]
